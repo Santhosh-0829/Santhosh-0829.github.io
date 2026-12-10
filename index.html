@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Santhosh Kumar R | Engineer. Entrepreneur. Creative Thinker.</title>
+<meta name="claude:search" content="Personal brand portfolio of Santhosh Kumar R, a Computer Science and Business Systems engineering student and entrepreneur from Tamil Nadu. Dark, lime-accented single page with a journey timeline, two project case studies (HUSTLE HUB Men’s Wear and an AI code quality system), skills, achievements, certifications and contact links.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--card:#151515;--line:#262626;--tx:#f4f4f0;--mut:#9a9a94;--lime:#c6ff00;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*:before,*:after{box-sizing:inherit}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:'Space Grotesk',system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}section{padding:96px 6vw;max-width:1200px;margin:auto}
+h1,h2,h3{line-height:1.05;margin:0}h2{font-size:clamp(2rem,5vw,3.6rem);font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
+.lime{color:var(--lime)}.eye{font-size:.8rem;letter-spacing:.2em;color:var(--lime);text-transform:uppercase;margin-bottom:10px}.mut{color:var(--mut)}
+#bar{position:fixed;top:0;left:0;height:3px;background:var(--lime);width:0;z-index:60}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;backdrop-filter:blur(14px);background:rgba(10,10,10,.7);border-bottom:1px solid var(--line)}
+nav b{font-size:1.15rem}nav b i{color:var(--lime);font-style:normal}.links{display:flex;gap:20px;font-size:.85rem}.links a{color:var(--mut);transition:.2s}.links a:hover,.links a.on{color:var(--lime)}
+#bg{display:none;background:none;border:1px solid var(--line);color:var(--tx);border-radius:8px;padding:6px 12px;font:inherit}
+@media(max-width:900px){#bg{display:block}.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#0a0a0aF2;padding:18px 6vw;gap:14px}.links.open{display:flex}}
+#home{min-height:100vh;display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:30px;padding-top:120px}
+@media(max-width:900px){#home{grid-template-columns:1fr}}
+h1{font-size:clamp(2.6rem,8vw,6rem);font-weight:700;letter-spacing:-.03em}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{padding:13px 24px;border-radius:99px;border:1px solid var(--line);font:inherit;font-weight:500;color:var(--tx);background:none;cursor:pointer;transition:.25s}
+.btn.p{background:var(--lime);color:#000;border-color:var(--lime)}.btn:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(198,255,0,.18);border-color:var(--lime)}
+.stage{perspective:900px;height:300px;display:grid;place-items:center}.cube{width:150px;height:150px;position:relative;transform-style:preserve-3d;animation:spin 18s linear infinite}
+.cube div{position:absolute;inset:0;border:1.5px solid var(--lime);background:rgba(198,255,0,.05);display:grid;place-items:center;font-weight:700;font-size:.8rem;letter-spacing:.15em;color:var(--lime)}
+.cube div:nth-child(1){transform:translateZ(75px)}.cube div:nth-child(2){transform:rotateY(90deg) translateZ(75px)}.cube div:nth-child(3){transform:rotateY(180deg) translateZ(75px)}.cube div:nth-child(4){transform:rotateY(-90deg) translateZ(75px)}.cube div:nth-child(5){transform:rotateX(90deg) translateZ(75px)}.cube div:nth-child(6){transform:rotateX(-90deg) translateZ(75px)}
+@keyframes spin{to{transform:rotateX(360deg) rotateY(360deg)}}
+.mq{overflow:hidden;border-block:1px solid var(--line);padding:16px 0;background:#0e0e0e}.mq div{display:flex;gap:46px;white-space:nowrap;width:max-content;animation:mq 26s linear infinite;font-size:1.6rem;font-weight:700;color:var(--line);-webkit-text-stroke:1px #555}
+.mq span:nth-child(even){color:var(--lime);-webkit-text-stroke:0}@keyframes mq{to{transform:translateX(-50%)}}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:30px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;transition:.3s}.card:hover{border-color:var(--lime);transform:translateY(-5px)}.card h3{font-size:1.15rem;margin-bottom:6px}.card p{margin:0;color:var(--mut);font-size:.92rem}
+.tl{position:relative;margin-top:36px;padding-left:34px;border-left:2px solid var(--line)}.tli{position:relative;margin-bottom:22px;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;transition:.3s}
+.tli:before{content:"";position:absolute;left:-43px;top:22px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--lime)}.tli.o,.tli:hover{border-color:var(--lime)}.tli.o:before{background:var(--lime)}
+.tli b{display:flex;justify-content:space-between}.tli em{font-style:normal;color:var(--lime);font-size:.8rem}.tli p{max-height:0;overflow:hidden;margin:0;color:var(--mut);transition:max-height .4s,margin .4s}.tli.o p{max-height:120px;margin-top:8px}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px;margin-top:34px}
+.pc{transform-style:preserve-3d;transition:transform .15s,border-color .3s;cursor:pointer;background:linear-gradient(160deg,#181818,#0f0f0f);border:1px solid var(--line);border-radius:22px;padding:30px;min-height:330px;display:flex;flex-direction:column}
+.pc:hover{border-color:var(--lime)}.pc .n{font-size:4.5rem;font-weight:700;color:transparent;-webkit-text-stroke:1px var(--lime);line-height:1}.pc h3{font-size:1.7rem;margin:14px 0 6px}.pc .cat{color:var(--lime);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:16px}.tag{font-size:.78rem;border:1px solid var(--line);border-radius:99px;padding:4px 12px;color:var(--mut)}
+.chip{cursor:pointer;font:inherit;background:none;color:var(--mut);border:1px solid var(--line);border-radius:99px;padding:8px 18px;transition:.2s}.chip.on,.chip:hover{background:var(--lime);color:#000;border-color:var(--lime)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;min-height:96px}.pills .tag{font-size:.95rem;padding:9px 18px;color:var(--tx);animation:pop .4s both}@keyframes pop{from{opacity:0;transform:scale(.8)}}
+.gh{display:flex;flex-direction:column;gap:8px}.gh h3{font-size:1.05rem;word-break:break-word}.gh .go{margin-top:auto;color:var(--lime);font-size:.85rem}
+.big{font-size:clamp(2.2rem,7vw,5rem);font-weight:700;letter-spacing:-.03em}
+#modal{position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:80;display:none;overflow:auto;padding:5vh 4vw}#modal.show{display:block}
+.mb{max-width:900px;margin:auto;background:#111;border:1px solid var(--lime);border-radius:22px;padding:clamp(20px,4vw,44px);position:relative}.x{position:absolute;top:16px;right:16px}
+.mb h3{font-size:2rem;margin-bottom:6px}.mb h4{color:var(--lime);margin:22px 0 6px;font-size:.85rem;letter-spacing:.15em;text-transform:uppercase}.mb p{margin:0;color:#cfcfc8}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}.flow span{border:1px solid var(--lime);border-radius:10px;padding:8px 14px;font-size:.85rem}.flow i{color:var(--lime);font-style:normal}
+.cre{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:8px}.cre div{aspect-ratio:4/5;border-radius:14px;padding:16px;display:flex;flex-direction:column;justify-content:flex-end;font-weight:700;font-size:1.25rem;line-height:1.1}
+.cre div:nth-child(1){background:var(--lime);color:#000}.cre div:nth-child(2){background:#f4f4f0;color:#000}.cre div:nth-child(3){background:#222;border:1px solid var(--lime)}.cre small{font-weight:400;font-size:.7rem;opacity:.7;margin-top:6px}
+.ct a.row{display:flex;justify-content:space-between;padding:20px 4px;border-bottom:1px solid var(--line);font-size:clamp(1.2rem,3vw,1.9rem);transition:.3s}.ct a.row:hover{color:var(--lime);padding-left:18px}
+footer{text-align:center;color:var(--mut);padding:40px;font-size:.85rem;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<div id="bar"></div>
+<nav><b>SANTHOSH KUMAR R<i>.</i></b><button id="bg" aria-label="Menu">Menu</button>
+<div class="links" id="lk"><a href="#home">Home</a><a href="#about">About</a><a href="#journey">Journey</a><a href="#projects">Projects</a><a href="#business">Entrepreneurship</a><a href="#skills">Skills</a><a href="#achievements">Achievements</a><a href="#certs">Certifications</a><a href="#contact">Contact</a></div></nav>
+
+<section id="home"><div><div class="eye">Santhosh Kumar R &middot; Tamil Nadu, India</div>
+<h1>BUILDING <span class="lime">IDEAS.</span> CREATING <span class="lime">IMPACT.</span> EXPLORING THE <span class="lime">FUTURE.</span></h1>
+<p class="mut" style="max-width:560px;font-size:1.1rem;margin-top:22px">I’m Santhosh Kumar R — an engineer, entrepreneur and creative thinker passionate about technology, business, innovation and building things that make a difference.</p>
+<div class="btns"><a class="btn p" href="#journey">Explore My Journey</a><a class="btn" href="#projects">View My Work</a><button class="btn" id="res">Download Resume</button></div></div>
+<div class="stage"><div class="cube" id="cube"><div>BUILD</div><div>CREATE</div><div>INNOVATE</div><div>LEARN</div><div>CODE</div><div>BRAND</div></div></div></section>
+<div class="mq"><div id="mqi"></div></div>
+
+<section id="about" class="rv"><div class="eye">About Me</div><h2>Technology meets <span class="lime">business.</span></h2>
+<p class="mut" style="max-width:760px;font-size:1.1rem">I’m pursuing Computer Science and Business Systems, combining technology with business understanding. I enjoy exploring emerging technologies, building digital products, solving real-world problems, experimenting with AI and creating business opportunities.</p>
+<p class="mut" style="max-width:760px;font-size:1.1rem">Beyond academics, I have entrepreneurial experience through my own men’s fashion retail business, <b style="color:var(--tx)">HUSTLE HUB</b>. My goal is to continuously learn, innovate and turn ideas into meaningful experiences.</p>
+<div class="grid"><div class="card"><h3>Engineer</h3><p>B.Tech CSBS, 2027 batch.</p></div><div class="card"><h3>Entrepreneur</h3><p>Runs HUSTLE HUB Men’s Wear.</p></div><div class="card"><h3>Creative Thinker</h3><p>Brand, design and ideas.</p></div><div class="card"><h3>Innovation Enthusiast</h3><p>AI, emerging tech, business.</p></div></div></section>
+
+<section id="journey" class="rv"><div class="eye">My Journey</div><h2>The path <span class="lime">so far.</span></h2><p class="mut">Tap a step to open it.</p>
+<div class="tl" id="tl"></div></section>
+
+<section id="projects" class="rv"><div class="eye">My Projects</div><h2>Two stories. <span class="lime">One mindset.</span></h2><p class="mut">Open a card for the full case study.</p>
+<div class="proj">
+<div class="pc" data-p="0"><div class="n">01</div><div class="cat">Entrepreneurship | Branding | Business Development</div><h3>HUSTLE HUB — Men’s Wear</h3><p class="mut">My entrepreneurial venture: retail, brand identity, promotions and customer engagement.</p><div class="tags"><span class="tag">Branding</span><span class="tag">Instagram</span><span class="tag">Retail</span></div></div>
+<div class="pc" data-p="1"><div class="n">02</div><div class="cat">Artificial Intelligence | Software Engineering</div><h3>AI-Powered Code Quality &amp; Bug Prediction System</h3><p class="mut">An intelligent code analysis system that predicts bug-prone modules and reports code quality.</p><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">ML</span><span class="tag">Tree-sitter</span></div></div></div>
+<div class="eye" style="margin-top:60px">More on GitHub</div><h2 style="font-size:clamp(1.6rem,4vw,2.4rem)">Code I’ve <span class="lime">shipped.</span></h2>
+<div class="grid" id="ghg"></div></section>
+
+<section id="business" class="rv"><div class="eye">Experience &amp; Entrepreneurship</div><div class="big">BEYOND CODE, <span class="lime">I BUILD BUSINESSES.</span></div>
+<p class="mut" style="max-width:700px;font-size:1.1rem;margin-top:16px">HUSTLE HUB Men’s Wear is my entrepreneurial journey: running a real retail brand where ideas have to work with real customers.</p>
+<div class="grid"><div class="card"><h3>Branding</h3><p>Brand identity and logo development.</p></div><div class="card"><h3>Retail Operations</h3><p>Running the day-to-day of a men’s wear business.</p></div><div class="card"><h3>Promotional Strategy</h3><p>Seasonal, student and birthday offers.</p></div><div class="card"><h3>Customer Engagement</h3><p>Instagram marketing and relationship building.</p></div><div class="card"><h3>Business Creativity</h3><p>Banners, posters and promotional creatives.</p></div></div></section>
+
+<section id="skills" class="rv"><div class="eye">Skills</div><h2>What I <span class="lime">work with.</span></h2><div id="chips" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px"></div><div class="pills" id="pills"></div></section>
+
+<section id="achievements" class="rv"><div class="eye">Achievements</div><h2>Milestones.</h2><div class="grid">
+<div class="card"><h3>iCUBE 4.0</h3><p>Presented Campus Connect at the National Level Technical Event, SVCE (2025).</p></div>
+<div class="card"><h3>CRYPTERA 2025</h3><p>Presented a research paper at the symposium, Coimbatore Institute of Technology.</p></div>
+<div class="card"><h3>Project Concepts</h3><p>Developed technology and AI-based project concepts.</p></div>
+<div class="card"><h3>HUSTLE HUB</h3><p>Entrepreneurial experience building my own retail brand.</p></div></div></section>
+
+<section id="certs" class="rv"><div class="eye">Certifications</div><h2>Always <span class="lime">learning.</span></h2><div class="grid" id="cg"></div>
+<div class="eye" style="margin-top:50px">Personal Interests</div><div class="pills" style="min-height:0" id="int"></div></section>
+
+<section id="contact" class="rv ct"><div class="eye">Contact</div><div class="big">LET’S CONNECT. <span class="lime">LET’S CREATE SOMETHING MEANINGFUL.</span></div>
+<div style="margin-top:34px"><a class="row" id="l-em"><span>Email</span><span>&rarr;</span></a><a class="row" id="l-li" target="_blank" rel="noopener"><span>LinkedIn</span><span>&rarr;</span></a><a class="row" id="l-gh" target="_blank" rel="noopener"><span>GitHub</span><span>&rarr;</span></a><a class="row" id="l-ig" target="_blank" rel="noopener"><span>Instagram</span><span>&rarr;</span></a></div>
+<div class="btns"><button class="btn p" id="res2">Download Resume</button></div></section>
+<footer>&copy; 2026 Santhosh Kumar R. Built with curiosity.</footer>
+<div id="modal"><div class="mb"><button class="btn x" id="mx">Close</button><div id="mc"></div></div></div>
+
+<script>
+// EDIT THESE: your links. Set resumeUrl to a public link to your resume PDF to make the button open it.
+const C={email:"santhoshkumar0804@gmail.com",linkedin:"https://www.linkedin.com/in/santhosh-kumar-00573b275",github:"https://github.com/Santhosh-0829",instagram:"https://www.instagram.com/",resumeUrl:""};
+const $=s=>document.querySelector(s);
+$("#l-em").href="mailto:"+C.email;$("#l-li").href=C.linkedin;$("#l-gh").href=C.github;$("#l-ig").href=C.instagram;
+$("#mqi").innerHTML=[..."ENGINEER|ENTREPRENEUR|TECHNOLOGY ENTHUSIAST|CREATIVE THINKER|INNOVATOR".split("|"),..."ENGINEER|ENTREPRENEUR|TECHNOLOGY ENTHUSIAST|CREATIVE THINKER|INNOVATOR".split("|")].map(t=>"<span>"+t+"</span>").join("");
+$("#bg").onclick=()=>$("#lk").classList.toggle("open");document.querySelectorAll("#lk a").forEach(a=>a.onclick=()=>$("#lk").classList.remove("open"));
+const J=[["Engineering journey","Computer Science and Business Systems","Pursuing B.Tech in Computer Science and Business Systems, combining technology with business understanding."],["Programming & web","Learning","Learning programming and web development: Java, Python, HTML, CSS and JavaScript."],["Practical projects","Building","Building practical technical projects that put what I learn to work."],["HUSTLE HUB","Entrepreneurship","Starting and developing HUSTLE HUB Men’s Wear, my own men’s fashion retail business."],["AI & innovation","Exploring","Exploring Generative AI, machine learning fundamentals and AI product ideas."],["Events & research","Presenting","Participating in technical events and research presentations, including iCUBE 4.0 and CRYPTERA 2025."]];
+$("#tl").innerHTML=J.map((j,i)=>`<div class="tli ${i?"":"o"}"><b>${j[0]}<em>0${i+1}</em></b><span class="mut" style="font-size:.85rem">${j[1]}</span><p>${j[2]}</p></div>`).join("");
+document.querySelectorAll(".tli").forEach(t=>t.onclick=()=>t.classList.toggle("o"));
+const SK={"Programming":["Java","Python","HTML","CSS","JavaScript"],"Development":["React","Material UI","FastAPI","Firebase","MongoDB","Node.js"],"AI & Innovation":["Generative AI","Machine Learning fundamentals","AI product ideation"],"Business & Creativity":["Entrepreneurship","Brand Building","Marketing","Business Strategy","Creative Thinking","Problem Solving"],"Tools":["GitHub","Canva","VS Code","AI productivity tools"]};
+const ks=Object.keys(SK);$("#chips").innerHTML=ks.map((k,i)=>`<button class="chip ${i?"":"on"}" data-k="${k}">${k}</button>`).join("");
+function sk(k){$("#pills").innerHTML=SK[k].map((s,i)=>`<span class="tag" style="animation-delay:${i*60}ms">${s}</span>`).join("")}sk(ks[0]);
+document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{document.querySelectorAll(".chip").forEach(x=>x.classList.remove("on"));c.classList.add("on");sk(c.dataset.k)});
+$("#cg").innerHTML=["Python Programming — GUVI","Static Website Development — NxtWave CCBP 4.0","Generative AI Mega Workshop 2.0 — NxtWave","Model Context Protocol Workshop — NxtWave","HackerRank Problem Solving Basics","GitHub Foundations","NPTEL Business Ethics"].map(c=>`<div class="card"><h3 style="font-size:1rem">${c}</h3></div>`).join("");
+$("#int").innerHTML=["Artificial Intelligence","Emerging Technologies","Entrepreneurship","Business Innovation","Creative Branding","Software Development","Continuous Learning"].map(t=>`<span class="tag" style="color:var(--tx)">${t}</span>`).join("");
+const PJ=[`<div class="eye">Entrepreneurship | Branding | Business Development</div><h3>HUSTLE HUB — Men’s Wear</h3>
+<h4>The venture</h4><p>My own men’s fashion retail business, where I handle retail operations, brand identity and logo development, promotional campaigns, Instagram marketing, customer engagement and business development.</p>
+<h4>Promotional creative concepts</h4><div class="cre"><div>SEASONAL OFFER<small>Festive and seasonal promotions</small></div><div>STUDENT OFFER<small>Made for campus customers</small></div><div>BIRTHDAY OFFER<small>Recognising loyal customers</small></div></div>
+<p class="mut" style="font-size:.8rem;margin-top:8px">Illustrative concept tiles. Swap in your real posters and banners in the page file.</p>
+<h4>Business journey</h4><div class="flow"><span>Idea</span><i>&rarr;</i><span>Brand identity</span><i>&rarr;</i><span>Retail launch</span><i>&rarr;</i><span>Campaigns &amp; offers</span><i>&rarr;</i><span>Customer engagement</span></div>`,
+`<div class="eye">Artificial Intelligence | Software Engineering</div><h3>AI-Powered Code Quality &amp; Bug Prediction System</h3>
+<h4>Problem</h4><p>Code problems such as smells, vulnerabilities and bug-prone modules are hard to spot early by manual review alone.</p>
+<h4>Solution</h4><p>An intelligent code analysis system that analyses source code, detects code smells, identifies potential vulnerabilities, predicts bug-prone modules, evaluates maintainability and provides code quality insights.</p>
+<h4>Architecture</h4><div class="flow"><span>Source code</span><i>&rarr;</i><span>Tree-sitter + AST analysis</span><i>&rarr;</i><span>ML models</span><i>&rarr;</i><span>FastAPI service</span><i>&rarr;</i><span>Quality insights</span></div>
+<h4>Technologies</h4><div class="tags" style="padding:0"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Machine Learning</span><span class="tag">Tree-sitter</span><span class="tag">AST-based analysis</span></div>
+<h4>My contribution</h4><p>Member of the four-person final-year team at KPR Institute of Engineering and Technology behind the system’s design and its research paper.</p>`];
+const GH=[["Billing-Inventory-System","Full-stack billing and inventory management application for products, stock, customer billing and sales, with secure authentication, real-time stock updates, invoice generation, sales reports and a responsive dashboard.",["React.js","Java","Spring Boot","MySQL"]],["ai-job-matcher","Flask app that scores resume vs job description match using TF-IDF and shows an ATS readiness report.",["Python","Flask","TF-IDF"]],["IT-Service-Desk-SLA-Analytics","",[]]];
+$("#ghg").innerHTML=GH.map(g=>`<a class="card gh" href="https://github.com/Santhosh-0829/${g[0]}" target="_blank" rel="noopener"><h3>${g[0].replace(/[-_]/g," ")}</h3>${g[1]?`<p>${g[1]}</p>`:""}<div class="tags" style="padding:0">${g[2].map(t=>`<span class="tag">${t}</span>`).join("")}</div><span class="go">View on GitHub &rarr;</span></a>`).join("");
+document.querySelectorAll(".pc").forEach(c=>{c.onclick=()=>{$("#mc").innerHTML=PJ[c.dataset.p];$("#modal").classList.add("show")};
+c.onmousemove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*8}deg) rotateX(${-y*8}deg)`};c.onmouseleave=()=>c.style.transform=""});
+$("#mx").onclick=()=>$("#modal").classList.remove("show");$("#modal").onclick=e=>{if(e.target.id=="modal")$("#modal").classList.remove("show")};
+async function resume(){if(C.resumeUrl){window.open(C.resumeUrl,"_blank","noopener");return}
+ let d=null;try{d=await claude.use("downloads")}catch(e){}
+ 
+ const t=`SANTHOSH KUMAR R\nEngineer | Entrepreneur | Creative Thinker\nTamil Nadu, India\n${C.email} | ${C.linkedin} | ${C.github}\n\nEDUCATION\nB.Tech Computer Science and Business Systems (2027 batch)\n\nPROJECTS\n- HUSTLE HUB Men’s Wear: own men’s fashion retail business (branding, promotions, Instagram marketing, customer engagement)\n- AI-Powered Code Quality & Bug Prediction System (Python, FastAPI, ML, Tree-sitter, AST analysis)\n\nSKILLS\n${ks.map(k=>k+": "+SK[k].join(", ")).join("\n")}\n\nACHIEVEMENTS\n- Presented Campus Connect at iCUBE 4.0, SVCE (2025)\n- Presented a research paper at CRYPTERA 2025, Coimbatore Institute of Technology\n\nCERTIFICATIONS\nPython Programming (GUVI); Static Website Development (NxtWave CCBP 4.0); Generative AI Mega Workshop 2.0 (NxtWave); Model Context Protocol Workshop (NxtWave); HackerRank Problem Solving Basics; GitHub Foundations; NPTEL Business Ethics\n`;
+ const bl=new Blob([t],{type:"text/plain"});if(d){try{await d.save({filename:"Santhosh_Kumar_Resume.txt",data:bl})}catch(e){}}else{const l=document.createElement("a");l.href=URL.createObjectURL(bl);l.download="Santhosh_Kumar_Resume.txt";l.click()}}
+$("#res").onclick=resume;$("#res2").onclick=resume;
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add("in")),{threshold:.12});document.querySelectorAll(".rv").forEach(s=>io.observe(s));
+const secs=[...document.querySelectorAll("section")],ls=[...document.querySelectorAll("#lk a")];
+addEventListener("scroll",()=>{const h=document.documentElement;$("#bar").style.width=(scrollY/(h.scrollHeight-innerHeight)*100)+"%";let cur=secs[0].id;secs.forEach(s=>{if(scrollY>=s.offsetTop-160)cur=s.id});ls.forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+cur))},{passive:true});
+</script></body></html>
